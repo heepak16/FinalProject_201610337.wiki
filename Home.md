@@ -13,7 +13,7 @@
 
 > 개발 환경
 
-자바스크립트
+Visual Studio Code
 
 
 > 시스템 구성도
