@@ -30,7 +30,7 @@
 
 ### 시스템 구성도
 
-<img width="410" alt="기획서 이미지" src="https://github.com/heepak16/FinalProject_201610337/assets/73806942/85fe4029-22d6-40e3-b219-85f3e3511d1c">
+<img width="550" alt="기획서 이미지" src="https://github.com/heepak16/FinalProject_201610337/assets/73806942/85fe4029-22d6-40e3-b219-85f3e3511d1c">
 
 
 
