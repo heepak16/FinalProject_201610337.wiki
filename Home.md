@@ -16,7 +16,7 @@ Visual Studio Code
 
 > 시스템 구성도
 
-아직 미정
+계획중
 
 
 > 구현 기술
