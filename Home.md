@@ -16,7 +16,7 @@ Visual Studio Code
 
 > 시스템 구성도
 
-계획중
+구상중
 
 
 > 구현 기술
