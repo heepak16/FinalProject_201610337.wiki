@@ -34,7 +34,7 @@
 
 ### 시스템 구성도
 
-<img width="580" alt="기능구성도 이미지" src="https://github.com/heepak16/FinalProject_201610337/assets/73806942/4c5ee8a2-bf0f-448c-b3de-e46309248fd8">
+<img width="580" alt="시스템구성도 이미지" src="https://github.com/heepak16/FinalProject_201610337/assets/73806942/d4b71953-ddd5-409c-8639-ee5858e85f1f">
 
 
 ### 구현 기술
